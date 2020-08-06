@@ -13,7 +13,7 @@ and if you want change ability or close the book. Hold Right-Click again while y
 
 Currently, there are a total of 3 abilities:
 * Separation
-* Control
+* [Control](https://github.com/PierKnight100/Soulnomicon/wiki/Control-Ability)
 * Clairvoyance
 
 
