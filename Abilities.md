@@ -6,7 +6,7 @@ First of all you need to acquire a soulnomicon, an ancient book found in a under
 
 Hold Right-Click and select an ability by moving your mouse in that direction
 
-![Ability Wheel](https://lh3.googleusercontent.com/pw/ACtC-3cNSZjtM3vCCw6jEQLcoVJRAqbcKTuoinTukSIHI4YUQX3Q2mNcZlxBuQUVNnFG6__vI1u-uCXI0x9OK7r7p2FA6yQhKxnGsPmZj5POx-oSk0razdf_zuwLKuK6ysOtyoib4jB8-n4Ujyhge76ZZqY=w854-h480-no?authuser=0)
+![Ability Wheel](https://i.imgur.com/DgiwPDl.gif)
 
 After this, the soulnomicon will fly around you. From now on you can use the selected ability by pressing the "Cast Key-Binding" (default is M)
 and if you want change ability or close the book. Hold Right-Click again while your hand is empty.
