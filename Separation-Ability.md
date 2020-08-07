@@ -6,9 +6,10 @@ This ability separates your soul from your body, as a result you can go through 
 
 Be aware, this ability consumes your soul every half second!
 
+![separation](https://i.imgur.com/kTIcmLI.gif)
 
 
 When separated your body is still targeted by mobs
 
-![mob separation](https://lh3.googleusercontent.com/Y6mYkDENZyXWDlNFrcID4q8JOVCUbnFfZfjomsczURCFIJnTMORb7rumsOhmTWK5acuSRVsZeGFjXq19c_4jdPeYdQ36IVkapK9fKV3RiWq4g62a1-qu3jp6ahfpwFSx6TYKRC8z_fjYO9OiWZe-4Vz69FXw5K6C6lx-YhgBV5GfieeLTq6uZdD8w_WjsbHNJJV7gWK-cmpfSNPUDaR6FRcIoS9Tte4hLB7xGLPw5JPDZ3fsYv-ozp7rfIPp4lUeLLLKQjwcqeDdb0KU6QkUMLgufi8VmISh7BI1udhSnzvJ_oBrhRx8NB_TPM-xCHJgWiBybljIGt3_yEV5rP6H3YGONEKy1AIGg5ynWrsWepeBdqBW28dVM_kg5-0Qfmd6W5iApaoAucFF5TkMr8FXo0H_e52CnEapoeXDBdQ_ITbGXaF2dtj8GbJIVA-n-OXHkEDTXEnwnPzRO-mqpclMp_0NRJakxxMm27CSFVhbWaEZZYaGDRaEvpEeveSMfAefmD6MsDJ0Gs1vcj6JCzgZ-I9_e30tt5UESkdPlNG_KeH6QeHFL9Wy9now6cl0InRDo0dQTtdyFohJyG_E-VHFWhLmzfAtjdnnZ5eWYb2X8Lw8ATX-GT8rRHLBnNktJqQTefNjIEVQc2AXkBfQtR25gydwZesbfBK8cLgcHG2FibB8sDr3FJidSsj1unE=w854-h480-no?authuser=0)
+![mob separation](https://i.imgur.com/psiAkCw.gif)
 
