@@ -20,7 +20,7 @@ When an ability can be casted, You can see a preview of how much soul that cast 
 Currently, there are a total of 3 abilities:
 * [Separation](https://github.com/PierKnight100/Soulnomicon/wiki/Separation-Ability)
 * [Control](https://github.com/PierKnight100/Soulnomicon/wiki/Control-Ability)
-* Clairvoyance
+* [Clairvoyance](https://github.com/PierKnight100/Soulnomicon/wiki/Clairvoyance-Ability)
 
 
  
