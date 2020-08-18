@@ -21,6 +21,7 @@ Currently, there are a total of 3 abilities:
 * [Separation](https://github.com/PierKnight100/Soulnomicon/wiki/Separation-Ability)
 * [Control](https://github.com/PierKnight100/Soulnomicon/wiki/Control-Ability)
 * [Clairvoyance](https://github.com/PierKnight100/Soulnomicon/wiki/Clairvoyance-Ability)
+* [ToolFlux](https://github.com/PierKnight100/Soulnomicon/wiki/Toolflux-Ability)
 
 
  
